@@ -18,7 +18,7 @@ configurable colors.
 ### Build
 
 ```bash
-make        # build the mandatory program (cub3D)
+make        # build cub3D
 make bonus  # build the bonus version
 make clean  # remove object files
 make fclean # remove object files and the binary

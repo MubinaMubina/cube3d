@@ -20,7 +20,7 @@ configurable colors.
 ### Build
 
 ```bash
-make        # build cub3D (mandatory)
+make        # build cub3D
 make clean  # remove object files
 make fclean # remove object files and the binary
 make re     # full rebuild

@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by mmubina and hmekouar.*
+*Made by mmubina and hmekouar.*
 
 # cub3D
 
@@ -108,13 +108,12 @@ A self-study path, in roughly the order it's needed for the build.
   check that the map is fully closed.
 - Robust error handling: clean exit, no leaks, no crashes.
 
-### 5. C fundamentals & 42 norm
-- The 42 Norm (function length, variable limits, etc.).
+### 5. C fundamentals
 - Memory management: `valgrind` for zero leaks; free MLX resources
   (`mlx_delete_image`, `mlx_terminate`).
 - Makefile: `all clean fclean re bonus`, no relinking, MLX42 (CMake) build.
 
-**Suggested order:** C/Makefile/norm refresher → MLX42 (pixel, image, keys)
+**Suggested order:** C/Makefile refresher → MLX42 (pixel, image, keys)
 → ray-casting (untextured walls, then textures) → movement & rotation →
 parsing + flood fill.
 
@@ -131,6 +130,4 @@ parsing + flood fill.
 
 AI was used as a study aid to **understand** concepts (the DDA loop, perpendicular
 distance, flood-fill map validation) and to draft documentation such as this
-README. All implementation logic was reviewed, tested, and is fully understood —
-in line with the 42 AI guidelines, so that every part can be explained and
-modified during the peer evaluation.
+README. All implementation logic was reviewed, tested, and is fully understood.

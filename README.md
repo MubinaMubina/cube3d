@@ -101,7 +101,7 @@ A self-study path, in roughly the order it's needed for the build.
 - `sin`, `cos`, `atan2`, and the `-lm` math library.
 - Mapping a grid to world space.
 
-### 4. Parsing (a large part of the grade)
+### 4. Parsing (a large part of the project)
 - Reading the file line by line (`open`/`read` or `get_next_line`).
 - Validating the 6 elements in any order, separated by spaces/empty lines.
 - Map validation: allowed chars only, exactly one player, and a flood-fill
